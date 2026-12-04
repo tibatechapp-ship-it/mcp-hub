@@ -16,6 +16,10 @@
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![Container](https://img.shields.io/badge/ghcr.io-mcp--hub-blue.svg)](https://github.com/tibatechapp-ship-it/mcp-hub/pkgs/container/mcp-hub)
 
+**mcp-hub** من إنتاج **Vixona Technologies** — استوديو هندسة ذكاء اصطناعي. للاستفسار التجاري أو التكامل أو الدعم: [vixonasupport@gmail.com](mailto:vixonasupport@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%D8%A9%20mcp-hub).
+
+[مشاريع Vixona](https://github.com/tibatechapp-ship-it/vixona) · [طلب استشارة](mailto:vixonasupport@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%D8%A9%20mcp-hub) · [الإبلاغ عن ثغرة](SECURITY.md) · [دليل المساهمة](CONTRIBUTING.md) · [قواعد السلوك](CODE_OF_CONDUCT.md) · [سجل الإصدارات](CHANGELOG.md) · [التوثيق](https://tibatechapp-ship-it.github.io/mcp-hub/)
+
 **Install note:** PyPI publishing is deferred; install from the PEP 503 index or
 the signed GitHub Release assets. See [`docs/install.md`](docs/install.md).
 
